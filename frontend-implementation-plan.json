@@ -1,0 +1,789 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Fresh Grocery - Premium Grocery Delivery Website Frontend",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create homepage with hero banner, categories, featured products, daily deals, testimonials, and app download sections",
+      "acceptanceCriteria": [
+        "Hero banner displays prominent fresh groceries image with call-to-action",
+        "Categories section shows all product categories with icons",
+        "Featured products section displays curated product cards",
+        "Daily deals section highlights discounted items",
+        "Testimonials section shows customer reviews",
+        "App download section with download links is visible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create homepage component with hero banner using frontend/public/assets/generated/hero-groceries.dim_1920x600.png, categories section with icons (frontend/public/assets/generated/category-fruits.dim_128x128.png, frontend/public/assets/generated/category-vegetables.dim_128x128.png, frontend/public/assets/generated/category-dairy.dim_128x128.png, frontend/public/assets/generated/category-meat.dim_128x128.png, frontend/public/assets/generated/category-bakery.dim_128x128.png), featured products section, daily deals section, testimonials using frontend/public/assets/generated/testimonial-avatar.dim_200x200.png, and app download section using frontend/public/assets/generated/app-download.dim_800x600.png"
+        },
+        {
+          "path": "frontend/src/components/HeroBanner.tsx",
+          "operation": "create",
+          "description": "Create hero banner component displaying frontend/public/assets/generated/hero-groceries.dim_1920x600.png with overlay text and call-to-action button"
+        },
+        {
+          "path": "frontend/src/components/CategoriesSection.tsx",
+          "operation": "create",
+          "description": "Create categories section component displaying category cards with generated icons and navigation to filtered product listings"
+        },
+        {
+          "path": "frontend/src/components/FeaturedProductsSection.tsx",
+          "operation": "create",
+          "description": "Create featured products section that fetches and displays curated product cards with add-to-cart functionality"
+        },
+        {
+          "path": "frontend/src/components/DailyDealsSection.tsx",
+          "operation": "create",
+          "description": "Create daily deals section displaying discounted products with countdown timers and discount badges"
+        },
+        {
+          "path": "frontend/src/components/TestimonialsSection.tsx",
+          "operation": "create",
+          "description": "Create testimonials section with customer reviews using frontend/public/assets/generated/testimonial-avatar.dim_200x200.png for avatars"
+        },
+        {
+          "path": "frontend/src/components/AppDownloadSection.tsx",
+          "operation": "create",
+          "description": "Create app download section with frontend/public/assets/generated/app-download.dim_800x600.png and download links for iOS and Android"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement product listing page with category filtering, search with auto-suggestions, and grid layout",
+      "acceptanceCriteria": [
+        "Products display in responsive grid layout",
+        "Category filter allows filtering by single or multiple categories",
+        "Search bar provides auto-suggestions as user types",
+        "Product cards show image, name, price, and discount badge"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductsPage.tsx",
+          "operation": "create",
+          "description": "Create products listing page with category filters, search bar with auto-suggestions using searchProductsByName, and responsive grid of product cards"
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "create",
+          "description": "Create product card component displaying product image (ExternalBlob), name, price, discount badge, and add-to-cart button. Use blob-storage component to render product images via getDirectURL(). Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/CategoryFilter.tsx",
+          "operation": "create",
+          "description": "Create category filter component with checkboxes for multiple category selection"
+        },
+        {
+          "path": "frontend/src/components/SearchBar.tsx",
+          "operation": "create",
+          "description": "Create search bar component with auto-suggestions using searchProductsByName backend method and debounced input"
+        },
+        {
+          "path": "frontend/src/hooks/useProducts.ts",
+          "operation": "create",
+          "description": "Create hook to fetch products and implement search using searchProductsByName"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create shopping cart system with add/remove, quantity selector, real-time updates, and sticky cart icon",
+      "acceptanceCriteria": [
+        "Add to cart button adds product to cart with quantity",
+        "Remove button removes product from cart",
+        "Quantity selector allows increasing/decreasing item quantities",
+        "Cart icon shows current item count and remains visible while scrolling",
+        "Cart updates instantly without page refresh"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/context/CartContext.tsx",
+          "operation": "create",
+          "description": "Create cart context with state management for cart items, add/remove/update quantity functions, and real-time cart total calculation"
+        },
+        {
+          "path": "frontend/src/components/CartIcon.tsx",
+          "operation": "create",
+          "description": "Create sticky cart icon component displaying item count badge that remains visible while scrolling"
+        },
+        {
+          "path": "frontend/src/pages/CartPage.tsx",
+          "operation": "create",
+          "description": "Create cart page displaying cart items with quantity selectors, remove buttons, item totals, and checkout button. Show frontend/public/assets/generated/empty-cart.dim_400x400.png when cart is empty"
+        },
+        {
+          "path": "frontend/src/components/QuantitySelector.tsx",
+          "operation": "create",
+          "description": "Create quantity selector component with increment/decrement buttons and numeric display"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement wishlist functionality for saving products",
+      "acceptanceCriteria": [
+        "Heart icon on product cards toggles wishlist status",
+        "Wishlist page displays all saved products",
+        "Products can be removed from wishlist",
+        "Products can be moved from wishlist to cart"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/context/WishlistContext.tsx",
+          "operation": "create",
+          "description": "Create wishlist context with state management for wishlist items, add/remove toggle, and move to cart functionality"
+        },
+        {
+          "path": "frontend/src/pages/WishlistPage.tsx",
+          "operation": "create",
+          "description": "Create wishlist page displaying saved products with remove and move-to-cart buttons"
+        },
+        {
+          "path": "frontend/src/components/WishlistButton.tsx",
+          "operation": "create",
+          "description": "Create wishlist heart icon button component for toggling wishlist status on product cards"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Build checkout flow with progress steps, address management, and Stripe payment integration",
+      "acceptanceCriteria": [
+        "Checkout displays clear progress steps (Cart → Address → Payment → Confirmation)",
+        "Address form allows adding and selecting delivery addresses",
+        "Stripe payment integration processes test payments",
+        "Payment verification confirms successful transactions",
+        "Order summary shows all items, prices, and total"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CheckoutPage.tsx",
+          "operation": "create",
+          "description": "Create checkout page with progress indicator, address selection, order summary, and payment initiation using createCheckoutSession. Use the stripe component to handle payment flows. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/CheckoutProgress.tsx",
+          "operation": "create",
+          "description": "Create checkout progress indicator showing Cart → Address → Payment → Confirmation steps"
+        },
+        {
+          "path": "frontend/src/components/AddressForm.tsx",
+          "operation": "create",
+          "description": "Create address form component for adding and selecting delivery addresses from UserProfile.addresses"
+        },
+        {
+          "path": "frontend/src/components/OrderSummary.tsx",
+          "operation": "create",
+          "description": "Create order summary component displaying cart items, subtotal, delivery fee, and total amount"
+        },
+        {
+          "path": "frontend/src/hooks/useCheckout.ts",
+          "operation": "create",
+          "description": "Create checkout hook with createCheckoutSession mutation that redirects to Stripe payment URL using window.location.href. Use the stripe component to integrate payment flows. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/PaymentSuccessPage.tsx",
+          "operation": "create",
+          "description": "Create payment success page displaying frontend/public/assets/generated/order-success.dim_500x500.png and order confirmation details"
+        },
+        {
+          "path": "frontend/src/pages/PaymentFailurePage.tsx",
+          "operation": "create",
+          "description": "Create payment failure page with error message and retry button"
+        },
+        {
+          "path": "frontend/src/components/StripeSetup.tsx",
+          "operation": "create",
+          "description": "Create Stripe configuration component for admin to set secretKey and allowedCountries using setStripeConfiguration and isStripeConfigured. Use the stripe component for configuration flows. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create order confirmation, live tracking with status updates, and order history page",
+      "acceptanceCriteria": [
+        "Order confirmation page displays order details and confirmation number",
+        "Order tracking shows current status (Pending, Packed, Shipped, Delivered)",
+        "Order history page lists all customer orders with filtering options",
+        "Each order shows items, date, status, and total amount"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/OrderConfirmationPage.tsx",
+          "operation": "create",
+          "description": "Create order confirmation page displaying order details, confirmation number, and estimated delivery time"
+        },
+        {
+          "path": "frontend/src/pages/OrderTrackingPage.tsx",
+          "operation": "create",
+          "description": "Create order tracking page with visual status indicator showing Pending → Packed → Shipped → Delivered progression"
+        },
+        {
+          "path": "frontend/src/pages/OrderHistoryPage.tsx",
+          "operation": "create",
+          "description": "Create order history page displaying all user orders fetched via getOrdersByUser with date filters and status filters"
+        },
+        {
+          "path": "frontend/src/components/OrderStatusBadge.tsx",
+          "operation": "create",
+          "description": "Create order status badge component with color-coded styling for different statuses"
+        },
+        {
+          "path": "frontend/src/hooks/useOrders.ts",
+          "operation": "create",
+          "description": "Create orders hook to fetch user orders using getOrdersByUser and handle order operations"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement one-click reorder functionality",
+      "acceptanceCriteria": [
+        "Reorder button appears on past orders in order history",
+        "Clicking reorder adds all items from that order to cart",
+        "User receives confirmation that items were added to cart"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ReorderButton.tsx",
+          "operation": "create",
+          "description": "Create reorder button component that adds all items from a past order to cart with confirmation toast"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Build product review and rating system with customer feedback form and review display",
+      "acceptanceCriteria": [
+        "Customers can submit reviews with star rating (1-5) and text comment",
+        "Product pages display all approved reviews with ratings",
+        "Average rating is calculated and displayed on product cards and detail pages",
+        "Reviews show customer name and date posted"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ProductDetailPage.tsx",
+          "operation": "create",
+          "description": "Create product detail page displaying full product information, reviews section, and add-to-cart functionality"
+        },
+        {
+          "path": "frontend/src/components/ReviewForm.tsx",
+          "operation": "create",
+          "description": "Create review submission form with star rating selector and text input for customer feedback"
+        },
+        {
+          "path": "frontend/src/components/ReviewsList.tsx",
+          "operation": "create",
+          "description": "Create reviews list component displaying all approved product reviews with star ratings, customer names, and dates"
+        },
+        {
+          "path": "frontend/src/components/StarRating.tsx",
+          "operation": "create",
+          "description": "Create star rating component for displaying and inputting ratings (1-5 stars)"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Create secure admin dashboard with product management, category management, and inventory tracking",
+      "acceptanceCriteria": [
+        "Admin can add new products with name, category, price, discount, stock, image, and description",
+        "Admin can edit existing product details",
+        "Admin can delete products",
+        "Admin can create, edit, and delete categories",
+        "Inventory levels are tracked and displayed",
+        "Low stock warnings appear for products below threshold"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/admin/AdminDashboard.tsx",
+          "operation": "create",
+          "description": "Create admin dashboard layout with navigation to product management, order management, analytics, and settings. Use the authorization component to restrict access to admin role. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/admin/ProductManagementPage.tsx",
+          "operation": "create",
+          "description": "Create admin product management page with product list, add/edit/delete functionality using addProduct, updateProduct, deleteProduct. Use the authorization component to guard admin-only operations and the blob-storage component for product image uploads. Verify the components' usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/admin/ProductForm.tsx",
+          "operation": "create",
+          "description": "Create product form component for adding/editing products with fields for name, category, price, discount, stock, image upload using ExternalBlob, and description. Use the blob-storage component for image handling. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/admin/CategoryManager.tsx",
+          "operation": "create",
+          "description": "Create category manager component for creating, editing, and deleting product categories"
+        },
+        {
+          "path": "frontend/src/components/admin/InventoryTable.tsx",
+          "operation": "create",
+          "description": "Create inventory table displaying all products with stock levels and low-stock warnings for items below threshold"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement admin order management with order list, detail view, and status updates",
+      "acceptanceCriteria": [
+        "Admin sees list of all orders with key details",
+        "Admin can view full order details including customer info and items",
+        "Admin can update order status through dropdown or status buttons",
+        "Status changes are reflected immediately in customer's order tracking"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/admin/OrderManagementPage.tsx",
+          "operation": "create",
+          "description": "Create admin order management page displaying all orders with filters and status update controls. Use the authorization component to restrict access. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/admin/OrderDetailModal.tsx",
+          "operation": "create",
+          "description": "Create order detail modal displaying full order information including customer details and order items"
+        },
+        {
+          "path": "frontend/src/components/admin/OrderStatusUpdater.tsx",
+          "operation": "create",
+          "description": "Create order status updater component with dropdown for changing order status (Pending, Packed, Shipped, Delivered)"
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Build admin analytics and revenue reporting with sales metrics and CSV export",
+      "acceptanceCriteria": [
+        "Dashboard displays key metrics (total revenue, order count, average order value)",
+        "Charts visualize sales trends over time",
+        "Admin can filter analytics by date range",
+        "CSV export downloads sales report with order details"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/admin/AnalyticsPage.tsx",
+          "operation": "create",
+          "description": "Create admin analytics page with revenue metrics, order statistics, sales charts, and CSV export functionality. Use the authorization component to restrict access. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/admin/RevenueMetrics.tsx",
+          "operation": "create",
+          "description": "Create revenue metrics component displaying total revenue, order count, and average order value with trend indicators"
+        },
+        {
+          "path": "frontend/src/components/admin/SalesChart.tsx",
+          "operation": "create",
+          "description": "Create sales chart component visualizing revenue trends over time with date range filters"
+        },
+        {
+          "path": "frontend/src/utils/csvExport.ts",
+          "operation": "create",
+          "description": "Create CSV export utility function to generate and download sales reports"
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Create admin review moderation system and discount coupon management",
+      "acceptanceCriteria": [
+        "Admin sees list of pending customer reviews",
+        "Admin can approve or reject reviews",
+        "Admin can create discount coupons with code, percentage, and expiration date",
+        "Admin can edit or deactivate coupons",
+        "Customers can apply valid coupon codes at checkout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/admin/ReviewModerationPage.tsx",
+          "operation": "create",
+          "description": "Create review moderation page for approving/rejecting customer reviews. Use the authorization component to restrict access. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/admin/CouponManagementPage.tsx",
+          "operation": "create",
+          "description": "Create coupon management page for creating, editing, and deactivating discount coupons. Use the authorization component to restrict access. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/admin/CouponForm.tsx",
+          "operation": "create",
+          "description": "Create coupon form for adding/editing coupons with code, percentage, and expiration date"
+        },
+        {
+          "path": "frontend/src/components/CouponInput.tsx",
+          "operation": "create",
+          "description": "Create coupon input component for customers to apply discount codes at checkout with validation"
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Implement Internet Identity authentication with role-based access control for Admin and Customer roles",
+      "acceptanceCriteria": [
+        "Users authenticate via Internet Identity (passkeys or social login)",
+        "System distinguishes between Admin and Customer roles",
+        "Admin routes are protected and inaccessible to customers",
+        "Customer data and orders are private and role-scoped",
+        "Authentication state persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LoginButton.tsx",
+          "operation": "create",
+          "description": "Create login button component using useInternetIdentity hook for authentication with loading states. Use the authorization component for login flows. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ProfileSetupModal.tsx",
+          "operation": "create",
+          "description": "Create profile setup modal that prompts new users for name and email using saveCallerUserProfile after first login. Use the authorization component for profile management. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useUserProfile.ts",
+          "operation": "create",
+          "description": "Create user profile hook using getCallerUserProfile and saveCallerUserProfile to manage user profile data. Use the authorization component for profile operations. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/ProtectedRoute.tsx",
+          "operation": "create",
+          "description": "Create protected route wrapper component that checks authentication and admin role using isCallerAdmin. Use the authorization component to implement role-based guards. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/AccessDeniedScreen.tsx",
+          "operation": "create",
+          "description": "Create access denied screen component displayed when unauthorized users try to access protected routes. Use the authorization component for access control UI. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Design premium, modern UI with light/dark mode, colorful grocery theme, smooth animations, and mobile-first responsive layout",
+      "acceptanceCriteria": [
+        "Light and dark mode toggle switches theme across entire site",
+        "Color palette uses fresh, grocery-themed colors (greens, oranges, yellows) avoiding blue and purple",
+        "Smooth transitions and micro-interactions on hover and click events",
+        "Cards have soft shadows and rounded corners",
+        "Glassmorphism effects applied to overlays and modals",
+        "Layout is fully responsive and optimized for mobile devices",
+        "Typography hierarchy is clear and readable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles with grocery-themed color palette (greens, oranges, yellows), CSS variables for light and dark mode, smooth transition utilities, and glassmorphism styles"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with custom grocery colors (greens, oranges, yellows), dark mode support, shadow utilities, and rounded corner scales"
+        },
+        {
+          "path": "frontend/src/components/ThemeToggle.tsx",
+          "operation": "create",
+          "description": "Create theme toggle component with sun/moon icon that switches between light and dark modes"
+        },
+        {
+          "path": "frontend/src/context/ThemeContext.tsx",
+          "operation": "create",
+          "description": "Create theme context managing light/dark mode state with localStorage persistence"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create layout component with header, footer, navigation, and theme provider wrapping all pages"
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Implement conversion optimization features including urgency indicators, social proof, free delivery threshold, recommendations, and loyalty points",
+      "acceptanceCriteria": [
+        "Low stock badge displays when product inventory is below threshold",
+        "Countdown timers appear on daily deals",
+        "Live orders counter shows recent order activity",
+        "Cart displays progress toward free delivery threshold",
+        "Product pages show recommended related products",
+        "Customers earn loyalty points on purchases",
+        "Loyalty points balance is visible in customer account",
+        "Points can be redeemed for discounts"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LowStockBadge.tsx",
+          "operation": "create",
+          "description": "Create low stock badge component that displays warning when product stock is below threshold"
+        },
+        {
+          "path": "frontend/src/components/CountdownTimer.tsx",
+          "operation": "create",
+          "description": "Create countdown timer component for daily deals with real-time updates"
+        },
+        {
+          "path": "frontend/src/components/LiveOrdersCounter.tsx",
+          "operation": "create",
+          "description": "Create live orders counter component displaying recent order activity for social proof"
+        },
+        {
+          "path": "frontend/src/components/FreeDeliveryProgress.tsx",
+          "operation": "create",
+          "description": "Create free delivery progress bar showing how much more is needed for free delivery"
+        },
+        {
+          "path": "frontend/src/components/ProductRecommendations.tsx",
+          "operation": "create",
+          "description": "Create product recommendations component displaying related products based on current product or cart contents"
+        },
+        {
+          "path": "frontend/src/components/LoyaltyPointsDisplay.tsx",
+          "operation": "create",
+          "description": "Create loyalty points display component showing current balance and redemption options"
+        },
+        {
+          "path": "frontend/src/context/LoyaltyContext.tsx",
+          "operation": "create",
+          "description": "Create loyalty context managing points balance, earning, and redemption logic"
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Implement trust-building elements including ratings, reviews, delivery estimates, and refund policy",
+      "acceptanceCriteria": [
+        "Star ratings are prominently displayed on product cards and pages",
+        "Customer testimonials are featured on homepage",
+        "Delivery time estimates are shown during checkout",
+        "Refund policy is easily accessible and clearly stated",
+        "Trust badges and security indicators appear at checkout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TrustBadges.tsx",
+          "operation": "create",
+          "description": "Create trust badges component displaying security and guarantee icons at checkout"
+        },
+        {
+          "path": "frontend/src/components/DeliveryEstimate.tsx",
+          "operation": "create",
+          "description": "Create delivery estimate component showing expected delivery timeframe during checkout"
+        },
+        {
+          "path": "frontend/src/pages/RefundPolicyPage.tsx",
+          "operation": "create",
+          "description": "Create refund policy page with clear terms and conditions"
+        }
+      ]
+    },
+    {
+      "id": "REQ-1",
+      "summary": "Wire homepage into application routing and navigation",
+      "acceptanceCriteria": [
+        "Homepage is accessible at root path",
+        "Navigation includes link to homepage"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for HomePage at root path and integrate Layout component with theme provider wrapping all routes"
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create navigation component with links to home, products, cart, wishlist, orders, login button, theme toggle, and cart icon"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Wire products page into application routing and navigation",
+      "acceptanceCriteria": [
+        "Products page is accessible via navigation",
+        "Category filtering works from homepage categories section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for ProductsPage at /products path with optional category query parameter"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Wire cart page into application routing and navigation",
+      "acceptanceCriteria": [
+        "Cart page is accessible via cart icon click",
+        "Navigation includes cart icon with item count"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for CartPage at /cart path and wrap app with CartContext provider"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Wire wishlist page into application routing and navigation",
+      "acceptanceCriteria": [
+        "Wishlist page is accessible via navigation",
+        "Wishlist icon shows item count"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for WishlistPage at /wishlist path and wrap app with WishlistContext provider"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Wire checkout and payment pages into application routing",
+      "acceptanceCriteria": [
+        "Checkout page is accessible from cart",
+        "Payment success/failure routes are registered",
+        "Stripe setup is accessible to admin"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for CheckoutPage at /checkout, PaymentSuccessPage at /payment-success, and PaymentFailurePage at /payment-failure"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Wire order confirmation, tracking, and history pages into application routing",
+      "acceptanceCriteria": [
+        "Order confirmation accessible after successful payment",
+        "Order tracking accessible from order history",
+        "Order history accessible via navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for OrderConfirmationPage at /order-confirmation/:orderId, OrderTrackingPage at /order-tracking/:orderId, and OrderHistoryPage at /orders"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Wire product detail page into application routing",
+      "acceptanceCriteria": [
+        "Product detail page accessible by clicking product cards",
+        "Reviews display on product detail page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for ProductDetailPage at /products/:productId"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Wire admin dashboard and product management into protected routing",
+      "acceptanceCriteria": [
+        "Admin dashboard only accessible to admin users",
+        "Admin navigation includes dashboard link",
+        "Unauthorized users see access denied screen"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add protected admin routes under /admin path including AdminDashboard at /admin, ProductManagementPage at /admin/products, wrapped with ProtectedRoute component requiring admin role"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Wire admin order management into protected routing",
+      "acceptanceCriteria": [
+        "Order management only accessible to admin users",
+        "Admin can access from dashboard navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add protected admin route for OrderManagementPage at /admin/orders wrapped with ProtectedRoute component"
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Wire admin analytics into protected routing",
+      "acceptanceCriteria": [
+        "Analytics only accessible to admin users",
+        "Admin can access from dashboard navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add protected admin route for AnalyticsPage at /admin/analytics wrapped with ProtectedRoute component"
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Wire admin review moderation and coupon management into protected routing",
+      "acceptanceCriteria": [
+        "Review moderation only accessible to admin users",
+        "Coupon management only accessible to admin users",
+        "Admin can access from dashboard navigation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add protected admin routes for ReviewModerationPage at /admin/reviews and CouponManagementPage at /admin/coupons wrapped with ProtectedRoute component"
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Wire profile setup modal and authentication state management",
+      "acceptanceCriteria": [
+        "Profile setup modal appears for new users after login",
+        "Modal does not flash on app load",
+        "Authentication state persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add ProfileSetupModal component that conditionally renders when user is authenticated and profile is null, using proper loading state checks to prevent flashing"
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Wire refund policy page into application routing",
+      "acceptanceCriteria": [
+        "Refund policy accessible from footer and checkout",
+        "Link appears in navigation footer"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for RefundPolicyPage at /refund-policy"
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create footer component with links to refund policy, terms of service, and social media"
+        }
+      ]
+    }
+  ]
+}

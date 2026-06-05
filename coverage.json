@@ -1,0 +1,391 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T04:18:54.627Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 17,
+    "implemented": 16,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Create homepage with hero banner featuring fresh groceries image, categories section, featured products section, daily deals section, testimonials section, and app download section",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Navigation.tsx"
+        ]
+      },
+      {
+        "id": "REQ-10",
+        "summary": "Implement admin order management system with order list view, order detail view, and ability to update order status (Pending, Packed, Shipped, Delivered)",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Build admin analytics and revenue reporting with sales metrics, order statistics, and CSV export functionality",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Create admin review moderation system and discount coupon management interface",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-13",
+        "summary": "Implement Internet Identity authentication with role-based access control distinguishing Admin and Customer roles with secure password-equivalent protection",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-14",
+        "summary": "Design premium, modern UI with light and dark mode toggle, colorful grocery-themed design, smooth animations, soft shadows, rounded cards, glassmorphism elements, and mobile-first responsive layout",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/ThemeToggle.tsx",
+          "frontend/src/context/ThemeContext.tsx",
+          "frontend/src/components/Layout.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/index.css",
+          "frontend/tailwind.config.js",
+          "frontend/src/components/ThemeToggle.tsx",
+          "frontend/src/components/Layout.tsx"
+        ]
+      },
+      {
+        "id": "REQ-15",
+        "summary": "Implement conversion optimization features including urgency indicators (limited stock, countdown timers), social proof elements (live orders counter), free delivery threshold display, smart product recommendations, and loyalty points system",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/LowStockBadge.tsx",
+          "frontend/src/components/CountdownTimer.tsx",
+          "frontend/src/components/LiveOrdersCounter.tsx",
+          "frontend/src/components/FreeDeliveryProgress.tsx",
+          "frontend/src/components/ProductRecommendations.tsx",
+          "frontend/src/components/LoyaltyPointsDisplay.tsx",
+          "frontend/src/context/LoyaltyContext.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/LowStockBadge.tsx",
+          "frontend/src/components/CountdownTimer.tsx",
+          "frontend/src/components/FreeDeliveryProgress.tsx",
+          "frontend/src/components/ProductRecommendations.tsx",
+          "frontend/src/components/LoyaltyPointsDisplay.tsx",
+          "frontend/src/context/LoyaltyContext.tsx"
+        ]
+      },
+      {
+        "id": "REQ-16",
+        "summary": "Implement trust-building elements throughout the site including product ratings display, customer reviews, delivery time estimates, and refund policy information",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Footer.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/src/components/Footer.tsx"
+        ]
+      },
+      {
+        "id": "REQ-17",
+        "summary": "Create Motoko backend data models for Users (with id, name, email, role, addresses, orderHistory), Products (with id, name, category, price, discount, stock, image, description, rating, reviews), Orders (with id, userId, items, totalAmount, paymentStatus, orderStatus, deliveryAddress, createdAt), and Reviews (with id, productId, userId, rating, comment, createdAt)",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-2",
+        "summary": "Implement product listing page with category filtering, search bar with auto-suggestions, and grid layout of product cards",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "summary": "Create shopping cart system with add to cart, remove from cart, quantity selector, real-time cart updates, and sticky cart icon with item count",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-4",
+        "summary": "Implement wishlist functionality allowing customers to save products for later viewing",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-5",
+        "summary": "Build checkout flow with progress steps, address management, and Stripe payment integration in test mode",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-6",
+        "summary": "Create order confirmation page, live order tracking with status updates, and order history page showing all past orders",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Implement one-click reorder functionality allowing customers to quickly reorder from past orders",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ReorderButton.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ReorderButton.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Build product review and rating system with customer feedback form, star rating input, and review display on product pages",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Create secure admin dashboard with product management (add, edit, delete products), category management, and inventory tracking",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/authorization/MixinAuthorization.mo",
+    "backend/authorization/access-control.mo",
+    "backend/blob-storage/Mixin.mo",
+    "backend/blob-storage/Storage.mo",
+    "backend/http-outcalls/outcall.mo",
+    "backend/main.mo",
+    "backend/stripe/stripe.mo",
+    "build-request.json",
+    "build-template/Dockerfile",
+    "build-template/LICENSE",
+    "build-template/README.md",
+    "build-template/deploy.sh",
+    "build-template/icp.yaml",
+    "build-template/package.json",
+    "build-template/pnpm-lock.yaml",
+    "build-template/pnpm-workspace.yaml",
+    "build-template/scripts/prune-unused-images.js",
+    "build-template/scripts/resize-images.js",
+    "build-template/src/backend/canister.yaml",
+    "build-template/src/backend/system-idl/aaaaa-aa.did",
+    "build-template/src/frontend/canister.yaml",
+    "build-template/src/frontend/components.json",
+    "build-template/src/frontend/env.json",
+    "build-template/src/frontend/eslint-rules/no-bigint-in-query-keys.js",
+    "build-template/src/frontend/eslint-rules/require-internet-identity-provider.js",
+    "build-template/src/frontend/eslint.config.js",
+    "build-template/src/frontend/package.json",
+    "build-template/src/frontend/postcss.config.js",
+    "build-template/src/frontend/src/components/ui/accordion.tsx",
+    "build-template/src/frontend/src/components/ui/alert-dialog.tsx",
+    "build-template/src/frontend/src/components/ui/alert.tsx",
+    "build-template/src/frontend/src/components/ui/aspect-ratio.tsx",
+    "build-template/src/frontend/src/components/ui/avatar.tsx",
+    "build-template/src/frontend/src/components/ui/badge.tsx",
+    "build-template/src/frontend/src/components/ui/breadcrumb.tsx",
+    "build-template/src/frontend/src/components/ui/button.tsx",
+    "build-template/src/frontend/src/components/ui/calendar.tsx",
+    "build-template/src/frontend/src/components/ui/card.tsx",
+    "build-template/src/frontend/src/components/ui/carousel.tsx",
+    "build-template/src/frontend/src/components/ui/chart.tsx",
+    "build-template/src/frontend/src/components/ui/checkbox.tsx",
+    "build-template/src/frontend/src/components/ui/collapsible.tsx",
+    "build-template/src/frontend/src/components/ui/command.tsx",
+    "build-template/src/frontend/src/components/ui/context-menu.tsx",
+    "build-template/src/frontend/src/components/ui/dialog.tsx",
+    "build-template/src/frontend/src/components/ui/drawer.tsx",
+    "build-template/src/frontend/src/components/ui/dropdown-menu.tsx",
+    "build-template/src/frontend/src/components/ui/form.tsx",
+    "build-template/src/frontend/src/components/ui/hover-card.tsx",
+    "build-template/src/frontend/src/components/ui/input-otp.tsx",
+    "build-template/src/frontend/src/components/ui/input.tsx",
+    "build-template/src/frontend/src/components/ui/label.tsx",
+    "build-template/src/frontend/src/components/ui/menubar.tsx",
+    "build-template/src/frontend/src/components/ui/navigation-menu.tsx",
+    "build-template/src/frontend/src/components/ui/pagination.tsx",
+    "build-template/src/frontend/src/components/ui/popover.tsx",
+    "build-template/src/frontend/src/components/ui/progress.tsx",
+    "build-template/src/frontend/src/components/ui/radio-group.tsx",
+    "build-template/src/frontend/src/components/ui/resizable.tsx",
+    "build-template/src/frontend/src/components/ui/scroll-area.tsx",
+    "build-template/src/frontend/src/components/ui/select.tsx",
+    "build-template/src/frontend/src/components/ui/separator.tsx",
+    "build-template/src/frontend/src/components/ui/sheet.tsx",
+    "build-template/src/frontend/src/components/ui/sidebar.tsx",
+    "build-template/src/frontend/src/components/ui/skeleton.tsx",
+    "build-template/src/frontend/src/components/ui/slider.tsx",
+    "build-template/src/frontend/src/components/ui/sonner.tsx",
+    "build-template/src/frontend/src/components/ui/switch.tsx",
+    "build-template/src/frontend/src/components/ui/table.tsx",
+    "build-template/src/frontend/src/components/ui/tabs.tsx",
+    "build-template/src/frontend/src/components/ui/textarea.tsx",
+    "build-template/src/frontend/src/components/ui/toggle-group.tsx",
+    "build-template/src/frontend/src/components/ui/toggle.tsx",
+    "build-template/src/frontend/src/components/ui/tooltip.tsx",
+    "build-template/src/frontend/src/hooks/use-mobile.tsx",
+    "build-template/src/frontend/src/lib/utils.ts",
+    "build-template/src/frontend/tsconfig.json",
+    "build-template/src/frontend/vite.config.js",
+    "build-template/tsconfig.json",
+    "caffeine.lock.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/public/assets/generated/app-download.dim_800x600.png",
+    "frontend/public/assets/generated/category-bakery.dim_128x128.png",
+    "frontend/public/assets/generated/category-dairy.dim_128x128.png",
+    "frontend/public/assets/generated/category-fruits.dim_128x128.png",
+    "frontend/public/assets/generated/category-meat.dim_128x128.png",
+    "frontend/public/assets/generated/category-vegetables.dim_128x128.png",
+    "frontend/public/assets/generated/empty-cart.dim_400x400.png",
+    "frontend/public/assets/generated/hero-groceries.dim_1920x600.png",
+    "frontend/public/assets/generated/order-success.dim_500x500.png",
+    "frontend/public/assets/generated/testimonial-avatar.dim_200x200.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/AccessDeniedScreen.tsx",
+    "frontend/src/components/AddressForm.tsx",
+    "frontend/src/components/AppDownloadSection.tsx",
+    "frontend/src/components/CategoriesSection.tsx",
+    "frontend/src/components/CategoryFilter.tsx",
+    "frontend/src/components/CheckoutProgress.tsx",
+    "frontend/src/components/CountdownTimer.tsx",
+    "frontend/src/components/DailyDealsSection.tsx",
+    "frontend/src/components/FeaturedProductsSection.tsx",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/FreeDeliveryProgress.tsx",
+    "frontend/src/components/HeroBanner.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/LoginButton.tsx",
+    "frontend/src/components/LowStockBadge.tsx",
+    "frontend/src/components/LoyaltyPointsDisplay.tsx",
+    "frontend/src/components/Navigation.tsx",
+    "frontend/src/components/OrderStatusBadge.tsx",
+    "frontend/src/components/OrderSummary.tsx",
+    "frontend/src/components/ProductCard.tsx",
+    "frontend/src/components/ProductRecommendations.tsx",
+    "frontend/src/components/ProfileSetupModal.tsx",
+    "frontend/src/components/QuantitySelector.tsx",
+    "frontend/src/components/ReorderButton.tsx",
+    "frontend/src/components/ReviewForm.tsx",
+    "frontend/src/components/ReviewsList.tsx",
+    "frontend/src/components/SearchBar.tsx",
+    "frontend/src/components/StarRating.tsx",
+    "frontend/src/components/StripeSetup.tsx",
+    "frontend/src/components/TestimonialsSection.tsx",
+    "frontend/src/components/ThemeToggle.tsx",
+    "frontend/src/components/admin/ProductForm.tsx",
+    "frontend/src/config.ts",
+    "frontend/src/context/CartContext.tsx",
+    "frontend/src/context/LoyaltyContext.tsx",
+    "frontend/src/context/WishlistContext.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useCheckout.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/hooks/useUserProfile.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/CartPage.tsx",
+    "frontend/src/pages/CheckoutPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/OrderConfirmationPage.tsx",
+    "frontend/src/pages/OrderHistoryPage.tsx",
+    "frontend/src/pages/OrderTrackingPage.tsx",
+    "frontend/src/pages/PaymentFailurePage.tsx",
+    "frontend/src/pages/PaymentSuccessPage.tsx",
+    "frontend/src/pages/ProductDetailPage.tsx",
+    "frontend/src/pages/ProductsPage.tsx",
+    "frontend/src/pages/RefundPolicyPage.tsx",
+    "frontend/src/pages/WishlistPage.tsx",
+    "frontend/src/pages/admin/AdminDashboard.tsx",
+    "frontend/src/pages/admin/AnalyticsPage.tsx",
+    "frontend/src/pages/admin/CouponManagementPage.tsx",
+    "frontend/src/pages/admin/OrderManagementPage.tsx",
+    "frontend/src/pages/admin/ProductManagementPage.tsx",
+    "frontend/src/pages/admin/ReviewModerationPage.tsx",
+    "frontend/src/ui-summary.json",
+    "frontend/src/utils/StorageClient.ts",
+    "frontend/src/utils/urlParams.ts",
+    "frontend/tailwind.config.js",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

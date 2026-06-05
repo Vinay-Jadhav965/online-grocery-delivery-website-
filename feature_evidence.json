@@ -1,0 +1,367 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-homepage-with-hero-banner-featuring-fresh-groceries-image-categories-section-featured-products-section-daily-deals-section-testimonials-section-and-app-download-section",
+      "featureTitle": "Create homepage with hero banner featuring fresh groceries image, categories section, featured products section, daily deals section, testimonials section, and app download section",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Navigation.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-product-listing-page-with-category-filtering-search-bar-with-auto-suggestions-and-grid-layout-of-product-cards",
+      "featureTitle": "Implement product listing page with category filtering, search bar with auto-suggestions, and grid layout of product cards",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-shopping-cart-system-with-add-to-cart-remove-from-cart-quantity-selector-real-time-cart-updates-and-sticky-cart-icon-with-item-count",
+      "featureTitle": "Create shopping cart system with add to cart, remove from cart, quantity selector, real-time cart updates, and sticky cart icon with item count",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-wishlist-functionality-allowing-customers-to-save-products-for-later-viewing",
+      "featureTitle": "Implement wishlist functionality allowing customers to save products for later viewing",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-checkout-flow-with-progress-steps-address-management-and-stripe-payment-integration-in-test-mode",
+      "featureTitle": "Build checkout flow with progress steps, address management, and Stripe payment integration in test mode",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-order-confirmation-page-live-order-tracking-with-status-updates-and-order-history-page-showing-all-past-orders",
+      "featureTitle": "Create order confirmation page, live order tracking with status updates, and order history page showing all past orders",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-one-click-reorder-functionality-allowing-customers-to-quickly-reorder-from-past-orders",
+      "featureTitle": "Implement one-click reorder functionality allowing customers to quickly reorder from past orders",
+      "files": [
+        "frontend/src/components/ReorderButton.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-product-review-and-rating-system-with-customer-feedback-form-star-rating-input-and-review-display-on-product-pages",
+      "featureTitle": "Build product review and rating system with customer feedback form, star rating input, and review display on product pages",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-secure-admin-dashboard-with-product-management-add-edit-delete-products-category-management-and-inventory-tracking",
+      "featureTitle": "Create secure admin dashboard with product management (add, edit, delete products), category management, and inventory tracking",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-admin-order-management-system-with-order-list-view-order-detail-view-and-ability-to-update-order-status-pending-packed-shipped-delivered",
+      "featureTitle": "Implement admin order management system with order list view, order detail view, and ability to update order status (Pending, Packed, Shipped, Delivered)",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-admin-analytics-and-revenue-reporting-with-sales-metrics-order-statistics-and-csv-export-functionality",
+      "featureTitle": "Build admin analytics and revenue reporting with sales metrics, order statistics, and CSV export functionality",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-admin-review-moderation-system-and-discount-coupon-management-interface",
+      "featureTitle": "Create admin review moderation system and discount coupon management interface",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-internet-identity-authentication-with-role-based-access-control-distinguishing-admin-and-customer-roles-with-secure-password-equivalent-protection",
+      "featureTitle": "Implement Internet Identity authentication with role-based access control distinguishing Admin and Customer roles with secure password-equivalent protection",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-premium-modern-ui-with-light-and-dark-mode-toggle-colorful-grocery-themed-design-smooth-animations-soft-shadows-rounded-cards-glassmorphism-elements-and-mobile-first-responsive-layout",
+      "featureTitle": "Design premium, modern UI with light and dark mode toggle, colorful grocery-themed design, smooth animations, soft shadows, rounded cards, glassmorphism elements, and mobile-first responsive layout",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/components/ThemeToggle.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-14"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-conversion-optimization-features-including-urgency-indicators-limited-stock-countdown-timers-social-proof-elements-live-orders-counter-free-delivery-threshold-display-smart-product-recommendations-and-loyalty-points-system",
+      "featureTitle": "Implement conversion optimization features including urgency indicators (limited stock, countdown timers), social proof elements (live orders counter), free delivery threshold display, smart product recommendations, and loyalty points system",
+      "files": [
+        "frontend/src/components/CountdownTimer.tsx",
+        "frontend/src/components/FreeDeliveryProgress.tsx",
+        "frontend/src/components/LowStockBadge.tsx",
+        "frontend/src/components/LoyaltyPointsDisplay.tsx",
+        "frontend/src/components/ProductRecommendations.tsx",
+        "frontend/src/context/LoyaltyContext.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-15"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-trust-building-elements-throughout-the-site-including-product-ratings-display-customer-reviews-delivery-time-estimates-and-refund-policy-information",
+      "featureTitle": "Implement trust-building elements throughout the site including product ratings display, customer reviews, delivery time estimates, and refund policy information",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "blob-storage@4.0.0",
+        "stripe@3.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "http-outcalls@3.0.0"
+      ],
+      "testIds": [
+        "REQ-16"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

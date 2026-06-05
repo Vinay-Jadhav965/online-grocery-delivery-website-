@@ -1,0 +1,411 @@
+{
+  "kind": "build_request",
+  "title": "Build premium grocery delivery website with order management and admin dashboard",
+  "projectName": "Fresh Grocery",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create homepage with hero banner featuring fresh groceries image, categories section, featured products section, daily deals section, testimonials section, and app download section",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Homepage with: Hero banner (fresh groceries image), Categories section, Featured products, Daily deals, Testimonials, App download section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero banner displays prominent fresh groceries image with call-to-action",
+        "Categories section shows all product categories with icons",
+        "Featured products section displays curated product cards",
+        "Daily deals section highlights discounted items",
+        "Testimonials section shows customer reviews",
+        "App download section with download links is visible"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement product listing page with category filtering, search bar with auto-suggestions, and grid layout of product cards",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Product listing page",
+          "Category filtering",
+          "Search bar with auto-suggestions"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Products display in responsive grid layout",
+        "Category filter allows filtering by single or multiple categories",
+        "Search bar provides auto-suggestions as user types",
+        "Product cards show image, name, price, and discount badge"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create shopping cart system with add to cart, remove from cart, quantity selector, real-time cart updates, and sticky cart icon with item count",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Add to cart / Remove",
+          "Quantity selector",
+          "Real-time cart update",
+          "Sticky cart icon with item count"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Add to cart button adds product to cart with quantity",
+        "Remove button removes product from cart",
+        "Quantity selector allows increasing/decreasing item quantities",
+        "Cart icon shows current item count and remains visible while scrolling",
+        "Cart updates instantly without page refresh"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement wishlist functionality allowing customers to save products for later viewing",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Wishlist"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Heart icon on product cards toggles wishlist status",
+        "Wishlist page displays all saved products",
+        "Products can be removed from wishlist",
+        "Products can be moved from wishlist to cart"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Build checkout flow with progress steps, address management, and Stripe payment integration in test mode",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Beautiful checkout flow with progress steps",
+          "Address management",
+          "Multiple payment options (Stripe/Razorpay test mode)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Checkout displays clear progress steps (Cart → Address → Payment → Confirmation)",
+        "Address form allows adding and selecting delivery addresses",
+        "Stripe payment integration processes test payments",
+        "Payment verification confirms successful transactions",
+        "Order summary shows all items, prices, and total"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create order confirmation page, live order tracking with status updates, and order history page showing all past orders",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Order confirmation page",
+          "Live order tracking status",
+          "Order history page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Order confirmation page displays order details and confirmation number",
+        "Order tracking shows current status (Pending, Packed, Shipped, Delivered)",
+        "Order history page lists all customer orders with filtering options",
+        "Each order shows items, date, status, and total amount"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement one-click reorder functionality allowing customers to quickly reorder from past orders",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Reorder in one click"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Reorder button appears on past orders in order history",
+        "Clicking reorder adds all items from that order to cart",
+        "User receives confirmation that items were added to cart"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Build product review and rating system with customer feedback form, star rating input, and review display on product pages",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Customer feedback form after delivery",
+          "Star rating system",
+          "Review display on product page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Customers can submit reviews with star rating (1-5) and text comment",
+        "Product pages display all approved reviews with ratings",
+        "Average rating is calculated and displayed on product cards and detail pages",
+        "Reviews show customer name and date posted"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Create secure admin dashboard with product management (add, edit, delete products), category management, and inventory tracking",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Secure Admin Dashboard",
+          "Add/Edit/Delete products",
+          "Manage categories",
+          "Inventory management"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin can add new products with name, category, price, discount, stock, image, and description",
+        "Admin can edit existing product details",
+        "Admin can delete products",
+        "Admin can create, edit, and delete categories",
+        "Inventory levels are tracked and displayed",
+        "Low stock warnings appear for products below threshold"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement admin order management system with order list view, order detail view, and ability to update order status (Pending, Packed, Shipped, Delivered)",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "View all orders",
+          "Update order status (Pending, Packed, Shipped, Delivered)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin sees list of all orders with key details",
+        "Admin can view full order details including customer info and items",
+        "Admin can update order status through dropdown or status buttons",
+        "Status changes are reflected immediately in customer's order tracking"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Build admin analytics and revenue reporting with sales metrics, order statistics, and CSV export functionality",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "View revenue analytics",
+          "Sales report export (CSV)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard displays key metrics (total revenue, order count, average order value)",
+        "Charts visualize sales trends over time",
+        "Admin can filter analytics by date range",
+        "CSV export downloads sales report with order details"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Create admin review moderation system and discount coupon management interface",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Manage customer reviews",
+          "Manage discount coupons",
+          "Review moderation system"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Admin sees list of pending customer reviews",
+        "Admin can approve or reject reviews",
+        "Admin can create discount coupons with code, percentage, and expiration date",
+        "Admin can edit or deactivate coupons",
+        "Customers can apply valid coupon codes at checkout"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Implement Internet Identity authentication with role-based access control distinguishing Admin and Customer roles with secure password-equivalent protection",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Secure authentication (JWT)",
+          "Role-based access (Admin / Customer)",
+          "Password hashing"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users authenticate via Internet Identity (passkeys or social login)",
+        "System distinguishes between Admin and Customer roles",
+        "Admin routes are protected and inaccessible to customers",
+        "Customer data and orders are private and role-scoped",
+        "Authentication state persists across sessions"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Design premium, modern UI with light and dark mode toggle, colorful grocery-themed design, smooth animations, soft shadows, rounded cards, glassmorphism elements, and mobile-first responsive layout",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Modern, clean, colorful grocery-themed design",
+          "Smooth animations (micro-interactions)",
+          "Soft shadows, rounded cards, glassmorphism elements",
+          "Mobile-first responsive design",
+          "Light and Dark mode toggle"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Light and dark mode toggle switches theme across entire site",
+        "Color palette uses fresh, grocery-themed colors (greens, oranges, yellows) avoiding blue and purple",
+        "Smooth transitions and micro-interactions on hover and click events",
+        "Cards have soft shadows and rounded corners",
+        "Glassmorphism effects applied to overlays and modals",
+        "Layout is fully responsive and optimized for mobile devices",
+        "Typography hierarchy is clear and readable"
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "text": "Implement conversion optimization features including urgency indicators (limited stock, countdown timers), social proof elements (live orders counter), free delivery threshold display, smart product recommendations, and loyalty points system",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Urgency (Limited stock, Countdown timer)",
+          "Social proof (Live orders counter)",
+          "Free delivery threshold",
+          "Smart product recommendations",
+          "Loyalty points system"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Low stock badge displays when product inventory is below threshold",
+        "Countdown timers appear on daily deals",
+        "Live orders counter shows recent order activity",
+        "Cart displays progress toward free delivery threshold",
+        "Product pages show recommended related products",
+        "Customers earn loyalty points on purchases",
+        "Loyalty points balance is visible in customer account",
+        "Points can be redeemed for discounts"
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "text": "Implement trust-building elements throughout the site including product ratings display, customer reviews, delivery time estimates, and refund policy information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Trust elements (reviews, ratings, delivery time, refund policy)",
+          "Happiness-driven design psychology"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Star ratings are prominently displayed on product cards and pages",
+        "Customer testimonials are featured on homepage",
+        "Delivery time estimates are shown during checkout",
+        "Refund policy is easily accessible and clearly stated",
+        "Trust badges and security indicators appear at checkout"
+      ]
+    },
+    {
+      "id": "REQ-17",
+      "text": "Create Motoko backend data models for Users (with id, name, email, role, addresses, orderHistory), Products (with id, name, category, price, discount, stock, image, description, rating, reviews), Orders (with id, userId, items, totalAmount, paymentStatus, orderStatus, deliveryAddress, createdAt), and Reviews (with id, productId, userId, rating, comment, createdAt)",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Users: id, name, email, password, role, address, orderHistory",
+          "Products: id, name, category, price, discount, stock, image, description, rating, reviews",
+          "Orders: id, userId, items, totalAmount, paymentStatus, orderStatus, deliveryAddress, createdAt",
+          "Reviews: id, productId, userId, rating, comment, createdAt"
+        ]
+      },
+      "acceptanceCriteria": [
+        "User model stores identity, role, and multiple addresses",
+        "Product model includes all pricing, inventory, and media fields",
+        "Order model tracks complete order lifecycle from creation to delivery",
+        "Review model links reviews to products and users with timestamps",
+        "All models use stable storage for data persistence across upgrades"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use Internet Identity for authentication instead of JWT",
+    "Use Motoko backend instead of Node.js/Express",
+    "Use Internet Computer stable storage instead of MongoDB",
+    "Email notifications are disabled - use in-app notifications only",
+    "Stripe integration must use test mode",
+    "Do not modify immutable frontend paths (useInternetIdentity.ts, useInternetIdentity.tsx, useActor.ts, main.tsx, components/ui)",
+    "Keep all backend logic in single main.mo actor file"
+  ],
+  "nonGoals": [
+    "Email notifications (requires paid subscription)",
+    "SMS or WhatsApp notifications",
+    "Real-time WebSocket features",
+    "Next.js framework (using Vite + React instead)",
+    "Third-party authentication providers beyond Internet Identity",
+    "External database integrations"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Fresh groceries hero banner with colorful vegetables and fruits in modern kitchen setting (hero-groceries.dim_1920x600.png)",
+      "App download section graphic showing mobile phone with grocery app interface (app-download.dim_800x600.png)",
+      "Testimonial customer avatar placeholder with friendly appearance (testimonial-avatar.dim_200x200.png)",
+      "Category icon for fruits with vibrant colors (category-fruits.dim_128x128.png)",
+      "Category icon for vegetables with fresh green theme (category-vegetables.dim_128x128.png)",
+      "Category icon for dairy products with clean white theme (category-dairy.dim_128x128.png)",
+      "Category icon for meat and seafood with red accent (category-meat.dim_128x128.png)",
+      "Category icon for bakery items with warm brown tones (category-bakery.dim_128x128.png)",
+      "Empty cart illustration with friendly shopping cart character (empty-cart.dim_400x400.png)",
+      "Order confirmation success illustration with checkmark and confetti (order-success.dim_500x500.png)"
+    ],
+    "edits": []
+  }
+}
